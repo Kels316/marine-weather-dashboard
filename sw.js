@@ -1,10 +1,10 @@
 // Marine Weather Dashboard — Service Worker
 // index.html  → network-first (always fresh when online)
-// tide-db.js  → cache-first  (12 MB, changes annually)
+// tide-db.js  → cache-first  (~17 MB, changes annually)
 // API calls   → network-first with offline fallback
 // tiles/CDN   → network-first
 
-const CACHE_NAME = 'mwd-v3';
+const CACHE_NAME = 'mwd-v4';
 
 const API_ORIGINS = [
   'https://api.open-meteo.com',

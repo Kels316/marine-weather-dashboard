@@ -1460,7 +1460,7 @@ function renderTides(lat, lon) {
     const data  = getANTTTides(station, nowMs);
     if (data) {
       headerEl.textContent = `Tides · ${station.name} · ${station.distKm} km`;
-      disclaimerEl.textContent = `ANTT 2026 · LAT datum · Not for navigation`;
+      disclaimerEl.textContent = `ANTT 2027 · LAT datum · Not for navigation`;
       if (lastExportData) lastExportData.tides = { station, events: data.events };
 
       const extremes = data.events.map(e => ({ t: e.ms, h: e.h, isHW: e.isHW }));
@@ -1726,7 +1726,7 @@ function buildWeatherSummary() {
                  '  ' + dt.toLocaleDateString([], {day:'2-digit', month:'short'});
       tideLines.push(`  ${e.isHW ? 'HW' : 'LW'}       : ${e.h.toFixed(2)} m  ${ts}`);
     }
-    tideLines.push('  (ANTT 2026 · LAT datum · Not for coastal navigation)');
+    tideLines.push('  (ANTT 2027 · LAT datum · Not for coastal navigation)');
   } else {
     tideLines.push('  No tide station within 150 km');
   }
@@ -1792,7 +1792,7 @@ function buildWeatherSummary() {
     '',
     '════════════════════════════════════════════',
     '  Phase Zero Marine Weather Dashboard',
-    '  Data: Open-Meteo · BOM · ANTT 2026',
+    '  Data: Open-Meteo · BOM · ANTT 2027',
     '════════════════════════════════════════════',
   ];
   return lines.join('\n');
