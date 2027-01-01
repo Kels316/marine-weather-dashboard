@@ -27,7 +27,7 @@ Calculated client-side from lat/lon — no extra API call:
 - Sun times table: astronomical, nautical, and civil twilight dawn/dusk, plus sunrise and sunset
 
 ### Tides
-Pure canvas chart from the ANTT 2026 tide database, showing 2 past and 4 future extremes with a NOW line. Nearest station within 150 km is auto-selected.
+Pure canvas chart from the ANTT 2027 tide database, showing 2 past and 4 future extremes with a NOW line. Nearest station within 150 km is auto-selected.
 
 ### General
 - Mobile responsive — two-column desktop layout collapses to single column on mobile
@@ -40,7 +40,7 @@ Pure canvas chart from the ANTT 2026 tide database, showing 2 past and 4 future 
 | Wind, temperature, pressure, humidity, cloud, visibility | [Open-Meteo Forecast API](https://open-meteo.com/) |
 | Waves, swell, ocean current, sea surface temperature | [Open-Meteo Marine API](https://marine-api.open-meteo.com/) |
 | Marine warnings | [BOM Weather API](https://api.weather.bom.gov.au/) (no key required) |
-| Tide predictions | ANTT 2026 database (`tide-db.js` — bundled) |
+| Tide predictions | ANTT 2027 database (`tide-db.js` — bundled) |
 | Sun & moon times | Calculated client-side (NOAA solar algorithm) |
 
 ## Usage
